@@ -1,8 +1,8 @@
 <script setup></script>
 
 <template>
-  <main>
-    <h1>À l'affiche</h1>
+  <main class="container page">
+    <h2>À l'affiche</h2>
   </main>
 </template>
 
