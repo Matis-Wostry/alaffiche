@@ -1,6 +1,6 @@
-# TP Noté
+# alaffiche
 
-Projet Vue 3 + Vite, avec Vue Router et Pinia.
+Application Vue 3 + Vite (Vue Router, Pinia) affichant le programme du cinéma Arena La Praille.
 
 ## Installation
 
@@ -25,7 +25,8 @@ npm run preview
 
 ```
 src/
-├── assets/       # CSS globaux, images
+├── assets/       # cinema.css (styles globaux), images
+├── data/         # arena-lapraille.js (données des films)
 ├── components/   # Composants réutilisables
 ├── router/       # Configuration des routes
 ├── stores/       # Stores Pinia

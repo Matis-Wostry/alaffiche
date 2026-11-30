@@ -2,7 +2,7 @@
 
 <template>
   <main>
-    <h1>TP Noté</h1>
+    <h1>À l'affiche</h1>
   </main>
 </template>
 
