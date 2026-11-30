@@ -25,8 +25,7 @@ npm run preview
 
 ```
 src/
-├── assets/       # cinema.css (styles globaux), images
-├── data/         # arena-lapraille.js (données des films)
+├── assets/       # cinema.css (styles globaux), arena-lapraille.js (données des films)
 ├── components/   # Composants réutilisables
 ├── router/       # Configuration des routes
 ├── stores/       # Stores Pinia
