@@ -27,7 +27,9 @@ const filmsFiltres = computed(() => {
 
   <ul class="film-list">
     <li v-for="film in filmsFiltres" :key="film.id">
-      <FilmCard :film="film" />
+      <RouterLink :to="`/film/${film.id}`">
+        <FilmCard :film="film" />
+      </RouterLink>
     </li>
   </ul>
 </template>
